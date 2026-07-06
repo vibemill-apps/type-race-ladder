@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Race</title>
+    <link rel="stylesheet" href="/static/game.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Typing Race</h1>
+        <div id="race-track">
+            <div id="passage-display"></div>
+            <div id="input-area">
+                <input type="text" id="typing-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" disabled>
+            </div>
+            <div id="bot-progress"></div>
+            <div id="player-progress">
+                <div id="player-bar"><span id="player-label">You</span></div>
+            </div>
+            <div id="stats">
+                <span id="wpm-display">WPM: 0</span>
+                <span id="accuracy-display">Accuracy: 100%</span>
+                <span id="time-display">Time: 0s</span>
+            </div>
+        </div>
+        <div id="controls">
+            <button id="start-btn">Start Race</button>
+        </div>
+        <div id="leaderboard">
+            <h2>Leaderboard</h2>
+            <table id="leaderboard-table">
+                <thead>
+                    <tr><th>#</th><th>Name</th><th>WPM</th><th>Accuracy</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+    <div id="game-over-overlay" class="hidden">
+        <div id="game-over-modal">
+            <h2 id="result-title">Race Over!</h2>
+            <p id="result-details"></p>
+            <div id="initials-input">
+                <label for="initials">Enter initials:</label>
+                <input type="text" id="initials" maxlength="3" autocomplete="off">
+                <button id="save-score-btn">Save Score</button>
+            </div>
+            <button id="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="/static/game.js"></script>
+</body>
+</html>
